@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tengger Grand Prix — balapan 3 putaran mengelilingi Kawah Bromo dan Danau Ranu melawan 5 rival.">
+<title>Tengger Grand Prix — Sirkuit Bromo</title>
+<style>
+  /* The page is a frame for the game: dark, centred, nothing to load. */
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #10161d;
+    height: 100%;
+    overflow: hidden;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+  }
+  canvas {
+    display: block;
+    background: #3f7a3a;
+    max-width: 100vw;
+    max-height: 100vh;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
